@@ -1,0 +1,66 @@
+# Core LangChain
+langchain
+streamlit
+
+# LLM Providers
+openai
+anthropic
+cohere
+google-generativeai
+huggingface_hub
+
+# Embeddings & Vector Stores
+sentence-transformers
+faiss-cpu
+chromadb
+pinecone-client
+weaviate-client
+qdrant-client
+python-multipart
+
+# Document Loaders / Parsing
+unstructured
+pypdf
+python-docx
+beautifulsoup4
+html2text
+langchain_community
+google-auth-oauthlib
+google-auth
+google-api-python-client
+
+# Text Splitters / NLP
+tiktoken
+nltk
+spacy
+
+# Tools & Agents
+duckduckgo-search
+serpapi
+wolframalpha
+
+# LangChain Extras
+langchain-openai
+langchain-google-genai
+langchainhub
+langchain-core
+langgraph
+langsmith
+
+# Server support
+fastapi
+uvicorn[standard]
+
+# Environment config
+python-dotenv
+
+# Jupyter & Dev
+ipython
+notebook
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+matplotlib
+fpdf
+pydantic[email]

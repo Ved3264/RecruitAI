@@ -1,0 +1,10 @@
+token.json
+tokens.json
+node_modules/
+dist/
+.env
+.DS_Store
+# OAuth secrets
+token.json
+tokens.json
+app/templates/credential.json
